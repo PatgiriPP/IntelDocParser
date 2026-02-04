@@ -1,0 +1,10 @@
+# Credentials and Secrets
+serviceAccountKey.json
+
+# Python Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Uploads (don't upload your passport!)
+uploads/
